@@ -34,6 +34,7 @@ Instruments, services and companies for mobile marketing and development
 * [AppOptim](http://www.appoptim.com/)
 * [AppsFire](http://appsfire.com)
 * [EveryAds](http://www.everyads.com/)
+* [SpokesX Short-Form Video Ad ROAS & Creative Refresh Calculator](https://www.spokesx.com/tools/short-form-video-ad-roas-calculator) - free browser calculator for mobile short-form video ad break-even CPA, net ROAS, creative fatigue refresh cadence, and CSV/JSON UTM tags. No signup.
 * [StartApp](http://startapp.com)
 
 ### InApp games
