@@ -52,6 +52,7 @@ Instruments, services and companies for mobile marketing and development
 * [DeltaDNA](http://www.deltadna.com)
 * [DevToDev](https://www.devtodev.com/)
 * [Dispply](http://dispply.com/)
+* [IAP Screenshot Check](https://iapscreenshot.com/) - Checks image dimensions, file format and transparency locally in the browser for App Store Connect in-app purchase review screenshots.
 * [Jeapie](https://jeapie.com)
 * [Kahuna](https://www.kahuna.com)
 * [MetricsCat](http://metricscat.com)
