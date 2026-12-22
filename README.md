@@ -78,6 +78,8 @@ Instruments, services and companies for mobile marketing and development
 * [Appfollow](http://appfollow.ru)
 * [LaunchKit](https://launchkit.io)
 * [MetricsCat](http://metricscat.com)
+* [ScrapingRabbit App Store Reviews Viewer](https://scrapingrabbit.com/free-tools/app-store-reviews-viewer) - free page showing the most helpful US App Store reviews of any app, with rating, date, title and text. No signup.
+* [ScrapingRabbit Google Play Reviews](https://scrapingrabbit.com/free-tools/google-play-reviews) - free page showing the 100 newest US Google Play reviews of any app in English, with stars, date and CSV download. No signup.
 
 ### Traffic
 
