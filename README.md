@@ -57,6 +57,7 @@ Instruments, services and companies for mobile marketing and development
 * [MetricsCat](http://metricscat.com)
 * [MobileAppTracking](http://www.mobileapptracking.com)
 * [Mobio](http://mobioinc.com)
+* [onestore.link](https://onestore.link) - one link (and QR code) that sends iPhone visitors to the App Store and Android visitors to Google Play. Free, no SDK.
 * [TapStream](https://tapstream.com)
 * [Urban Airship](http://urbanairship.com)
 * [SplitMetrics](http://splitmetrics.com/)
