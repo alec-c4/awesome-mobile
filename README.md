@@ -61,6 +61,7 @@ Instruments, services and companies for mobile marketing and development
 * [Urban Airship](http://urbanairship.com)
 * [SplitMetrics](http://splitmetrics.com/)
 * [Shotlingo — Screenshot Aspect Ratios](https://shotlingo.com/tools/screenshot-aspect-ratios) - free reference for every App Store, Google Play, and social screenshot aspect ratio, grouped by shared design canvas with copy-paste CSS values. No signup.
+* [ShotLocale Studio](https://shotlocale-studio.apps.grok.bot/) - Browser editor for localized App Store and Google Play screenshots: copy for every screen and language moves through a CSV matrix, headlines that run past their box are flagged, and exports come as a ZIP by locale and device.
 * [XShots](https://selfark.com/xshots/) - Native macOS app for designing, localizing and batch-exporting app-store screenshot sets. Paid after one three-day trial.
 
 ### App Reviews
