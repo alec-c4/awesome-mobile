@@ -48,6 +48,7 @@ Instruments, services and companies for mobile marketing and development
 * [Adjust](https://www.adjust.com)
 * [AppAnnie](https://www.appannie.com)
 * [AppScreen](https://appscreen.pro) - free browser editor for App Store and Google Play screenshots with iPhone and Android device frames, captions and backgrounds.
+* [App Store Screenshot Resizer](https://www.spectivmedia.co/tools/app-store-screenshot-resizer) - free browser tool that checks screenshots and resizes them to current iPhone, iPad and Google Play sizes. Images stay on the device. No signup.
 * [AppsFlyer](http://www.appsflyer.com)
 * [DeltaDNA](http://www.deltadna.com)
 * [DevToDev](https://www.devtodev.com/)
