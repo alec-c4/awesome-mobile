@@ -78,6 +78,7 @@ Instruments, services and companies for mobile marketing and development
 * [Appfollow](http://appfollow.ru)
 * [LaunchKit](https://launchkit.io)
 * [MetricsCat](http://metricscat.com)
+* [App Store & Google Play Reviews Scraper](https://apify.com/mcpkit/app-reviews-scraper)
 
 ### Traffic
 
