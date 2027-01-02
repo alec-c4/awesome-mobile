@@ -37,6 +37,7 @@ Instruments, services and companies for mobile marketing and development
 * [AppsFire](http://appsfire.com)
 * [EveryAds](http://www.everyads.com/)
 * [StartApp](http://startapp.com)
+* [Synter](https://synterai.com/mcp) - Open-source (MIT) Universal Ads MCP and platform for mobile user acquisition, retargeting, and attribution across Apple Search Ads, Meta, Google, TikTok, Snapchat, and AppLovin. Free own-account reads; paid writes from $20/mo.
 
 ### InApp games
 
