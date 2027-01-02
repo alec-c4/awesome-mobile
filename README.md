@@ -106,6 +106,7 @@ Instruments, services and companies for mobile marketing and development
 ### Push
 
 * [Firebase](https://www.firebase.com)
+* [Herald](https://runherald.com) - Push, email and in-app messages for mobile apps. Learns which message works for each person. In beta.
 * [InAppBlast](https://www.inappblast.com)
 * [Parse](https://parse.com)
 * [Pubnub](http://www.pubnub.com)
